@@ -16,7 +16,7 @@
   "dependencies": {
     "@azure/msal-browser": "^5.23.0",
     "@fluidframework/azure-client": "^1.2.0",
-    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/manrope": "^5.3.2",
     "@fontsource-variable/unbounded": "^5.3.0",
     "@microsoft/live-share": "^1.4.2",
     "@microsoft/teams-js": "^2.57.0",
